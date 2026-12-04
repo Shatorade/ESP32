@@ -56,51 +56,6 @@ Sensors allow an ESP32 to collect information about its surroundings.
 
 Some sensors connect directly to GPIO pins, while others communicate through I²C, SPI, or other interfaces. Check each sensor's voltage and wiring requirements before connecting it.
 
----
-
-## Projects We'll Explore
-
-### 01 — Getting Started
-- Install Arduino IDE.
-- Connect and identify your ESP32.
-- Upload your first program.
-- Blink an LED.
-- Understand GPIO pins.
-
-### 02 — Lights and Outputs
-- Control individual LEDs.
-- Create fading lights using PWM.
-- Control RGB LEDs.
-- Explore addressable LED strips.
-
-### 03 — Sensors and Inputs
-- Detect motion.
-- Measure temperature and humidity.
-- Measure distance.
-- Detect light levels.
-- Experiment with touch sensors.
-
-### 04 — Motors and Movement
-- Move a servo.
-- Control servo speed and position.
-- Explore DC motors and motor drivers.
-- Build simple mechanical experiments.
-
-### 05 — Wireless Communication
-- Create a Wi-Fi access point.
-- Control an ESP32 from a phone.
-- Host a simple webpage.
-- Send messages between two ESP32 boards using ESP-NOW.
-- Explore Bluetooth communication.
-
-### 06 — More Advanced Experiments
-- Combine multiple sensors.
-- Create automated responses.
-- Send sensor data to a computer.
-- Connect ESP32 projects to Python.
-- Explore battery-powered projects and deep sleep.
-
----
 
 ## Hardware: My Starter Kit
 
